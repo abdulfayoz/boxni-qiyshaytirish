@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    font-family: sans-serif;
+}
+.box h1{
+    font-weight: 700;
+    font-size: 30px;
+    line-height: 20px;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+}
+.box h2{
+        font-weight: 500;
+    font-size: 20px;
+    line-height: 20px;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+}
+.box p{
+        font-weight: 300;
+    font-size: 18px;
+    line-height: 20px;
+    letter-spacing: 0%;
+    color: #FFFFFF;
+}
+.box{
+    background-color: blue;
+    width: 400px;
+    border-radius: 20px;
+    height: 300px;
+    margin-left: 750px;
+    rotate: 7deg;
+}
